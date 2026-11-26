@@ -1,0 +1,9 @@
+{
+  "name": "n8n-course-dossier-generator",
+  "version": "1.0.0",
+  "description": "NBA & NAAC 57-Page Course Dossier Generator for n8n",
+  "main": "src/build_workflow.js",
+  "scripts": {
+    "build": "node src/build_workflow.js"
+  }
+}
